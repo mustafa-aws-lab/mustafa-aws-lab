@@ -1,6 +1,6 @@
 # Hi, I’m Mustafa
 
-I’m looking for an entry-level IT support or help desk role in Karachi. I use hands-on labs to practice Linux troubleshooting, networking and basic AWS deployments.
+I’m looking for an entry-level IT support or help desk role. I use hands-on labs to practice Linux troubleshooting, networking and basic AWS deployments.
 
 ## Featured project · [HOMEFOLIO](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app)
 
