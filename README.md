@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Mustafa
 
-<!--
-**mustafa-aws-lab/mustafa-aws-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m looking for an entry-level IT support or help desk role in Karachi. I use hands-on labs to practice Linux troubleshooting, networking and basic AWS deployments.
 
-Here are some ideas to get you started:
+## Featured project · [HOMEFOLIO](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I deployed a shared household expense tracker on Ubuntu using Amazon EC2. PM2 manages the Next.js application, and Amazon RDS hosts its PostgreSQL database.
+
+**Why was the old sign-in page still visible?** Git reported that the server was up to date. I checked which branch EC2 was running and found that the redesign was on a different branch. I switched branches and rebuilt the app. Now I check both the branch and commit before rebuilding.
+
+[Read the deployment notes and troubleshooting steps →](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app#basic-aws-deployment)
+
+## What I’m practicing
+
+- **IT support** — Narrowing down connectivity issues and documenting steps another technician can repeat.
+- **Linux** — Checking files, processes and application logs from the command line.
+- **Cloud operations** — Managing an EC2 application and checking database migrations with Prisma.
