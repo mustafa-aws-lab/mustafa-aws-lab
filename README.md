@@ -1,17 +1,23 @@
-# Hi, I’m Mustafa
+# Mustafa Ahmad
 
-I’m looking for an entry-level IT support or help desk role. I use hands-on labs to practice Linux troubleshooting, networking and basic AWS deployments.
+I'm looking for an entry-level IT support or help desk role in Karachi, Pakistan. My projects cover ticket triage, DNS troubleshooting, Linux permissions and AWS deployments.
 
-## Featured project · [HOMEFOLIO](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app)
+[Try the help desk simulator](https://mustafa-aws-lab.github.io/SupportDesk/) · [LinkedIn](https://www.linkedin.com/in/mustafa-ahmad-a55490458/)
 
-I deployed a shared household expense tracker on Ubuntu using Amazon EC2. PM2 manages the Next.js application, and Amazon RDS hosts its PostgreSQL database.
+## SupportDesk · Ticket triage and DNS troubleshooting
 
-**Why was the old sign-in page still visible?** Git reported that the server was up to date. I checked which branch EC2 was running and found that the redesign was on a different branch. I switched branches and rebuilt the app. Now I check both the branch and commit before rebuilding.
+A payroll portal works for one colleague but fails for another. In this simulated help desk, you can compare DNS results, correct the workstation settings and verify that the portal loads before closing the ticket. The queue includes eight fictional incidents.
 
-[Read the deployment notes and troubleshooting steps →](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app#basic-aws-deployment)
+[Open the project](https://github.com/mustafa-aws-lab/SupportDesk) · [Read the sample cases](https://github.com/mustafa-aws-lab/SupportDesk/blob/main/CASES.md)
 
-## What I’m practicing
+## Ubuntu · Department folder permissions
 
-- **IT support** — Narrowing down connectivity issues and documenting steps another technician can repeat.
-- **Linux** — Checking files, processes and application logs from the command line.
-- **Cloud operations** — Managing an EC2 application and checking database migrations with Prisma.
+I configured access for HR, Finance and IT using Linux groups and Bash. All nine checks passed. Each user could create a file in their own folder, and all six cross-department checks denied access.
+
+[Review the access matrix and scripts](https://github.com/mustafa-aws-lab/Linux-Helpdesk-Labs)
+
+## HOMEFOLIO · AWS deployment
+
+I deployed a shared household expense tracker on Ubuntu EC2 with PM2 and Amazon RDS for PostgreSQL. When the old sign-in page remained visible after a Git pull, I traced the issue to a branch mismatch, switched to the intended branch and rebuilt the app. I now check the branch and commit before rebuilding.
+
+[Read the deployment and troubleshooting notes](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app#basic-aws-deployment)
