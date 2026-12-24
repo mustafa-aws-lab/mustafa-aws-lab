@@ -1,6 +1,6 @@
 # Mustafa Ahmad
 
-I'm looking for an entry-level IT support or help desk role in Karachi, Pakistan. My projects cover ticket triage, DNS troubleshooting, Linux permissions and AWS deployments.
+I'm looking for an entry-level IT support or help desk role in Karachi, Pakistan. My projects cover ticket triage, DNS troubleshooting, directory accounts, Linux permissions and AWS deployments.
 
 [Try the help desk simulator](https://mustafa-aws-lab.github.io/SupportDesk/) · [LinkedIn](https://www.linkedin.com/in/mustafa-ahmad-a55490458/)
 
@@ -9,6 +9,12 @@ I'm looking for an entry-level IT support or help desk role in Karachi, Pakistan
 A payroll portal works for one colleague but fails for another. In this simulated help desk, you can compare DNS results, correct the workstation settings and verify that the portal loads before closing the ticket. The queue includes eight fictional incidents.
 
 [Open the project](https://github.com/mustafa-aws-lab/SupportDesk) · [Read the sample cases](https://github.com/mustafa-aws-lab/SupportDesk/blob/main/CASES.md)
+
+## Active Directory · Account support with Samba
+
+Six automated tickets cover onboarding, account recovery, reader groups, department transfers and offboarding in an offline Samba AD database. The AI-assisted lab checks each directory change and records what still needs user confirmation.
+
+[Read the ticket notes and verified results](https://github.com/mustafa-aws-lab/AD-Helpdesk-Lab)
 
 ## Ubuntu · Department folder permissions
 
