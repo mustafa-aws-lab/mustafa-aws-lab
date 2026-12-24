@@ -2,7 +2,13 @@
 
 I'm looking for an entry-level IT support or help desk role in Karachi, Pakistan. My projects cover ticket triage, network troubleshooting, directory accounts, Linux permissions and AWS deployments.
 
-[Try the help desk simulator](https://mustafa-aws-lab.github.io/SupportDesk/) · [LinkedIn](https://www.linkedin.com/in/mustafa-ahmad-a55490458/)
+[HOMEFOLIO on AWS](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app) · [Try the help desk simulator](https://mustafa-aws-lab.github.io/SupportDesk/) · [LinkedIn](https://www.linkedin.com/in/mustafa-ahmad-a55490458/)
+
+## HOMEFOLIO · AWS deployment
+
+I deployed a shared household expense tracker on Ubuntu EC2 with PM2 and Amazon RDS for PostgreSQL. When the old sign-in page remained visible after a Git pull, I traced the issue to a branch mismatch, switched to the intended branch and rebuilt the app. I now check the branch and commit before rebuilding.
+
+[Read the deployment and troubleshooting notes](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app#basic-aws-deployment)
 
 ## SupportDesk · Ticket triage and DNS troubleshooting
 
@@ -27,9 +33,3 @@ Six automated tickets cover onboarding, account recovery, reader groups, departm
 I configured access for HR, Finance and IT using Linux groups and Bash. All nine checks passed. Each user could create a file in their own folder, and all six cross-department checks denied access.
 
 [Review the access matrix and scripts](https://github.com/mustafa-aws-lab/Linux-Helpdesk-Labs)
-
-## HOMEFOLIO · AWS deployment
-
-I deployed a shared household expense tracker on Ubuntu EC2 with PM2 and Amazon RDS for PostgreSQL. When the old sign-in page remained visible after a Git pull, I traced the issue to a branch mismatch, switched to the intended branch and rebuilt the app. I now check the branch and commit before rebuilding.
-
-[Read the deployment and troubleshooting notes](https://github.com/mustafa-aws-lab/Aws-budget-sharing-app#basic-aws-deployment)
