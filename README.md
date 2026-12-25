@@ -33,3 +33,10 @@ Six automated tickets cover onboarding, account recovery, reader groups, departm
 I configured access for HR, Finance and IT using Linux groups and Bash. All nine checks passed. Each user could create a file in their own folder, and all six cross-department checks denied access.
 
 [Review the access matrix and scripts](https://github.com/mustafa-aws-lab/Linux-Helpdesk-Labs)
+
+
+## GitQuest · Interactive Git and cloud practice
+
+A browser-based training game with 30 missions across 10 worlds. Practice staging changes, resolving a merge conflict and rolling back a simulated HOMEFOLIO release. The terminal uses virtual files and a local commit graph. No AWS credentials or live infrastructure are needed.
+
+[View the project and run instructions](https://github.com/mustafa-aws-lab/mustafa-aws-lab/tree/main/projects/GitQuest)
